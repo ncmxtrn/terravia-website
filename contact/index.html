@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="fr" class="is-loading">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+
+    <meta name="format-detection" content="telephone=no, date=no, address=no, email=no" />
+    <meta name="chrome" content="nointentdetection" />
+    <title>Contact — Solutions Terravia</title>
+    <meta name="description" content="Contactez Solutions Terravia à Montréal pour discuter de votre projet de levés techniques et de données géospatiales par drone." />
+
+    <link rel="icon" href="../favicon.ico" sizes="32x32" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <meta name="theme-color" content="#1A3C34" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="../tokens.css">
+
+    <link rel="stylesheet" href="../style.css">
+
+    <link rel="stylesheet" href="../contact/contact.css">
+
+    <noscript><style>
+
+        html.is-loading body { opacity: 1; visibility: visible; animation: none; }
+        html.is-loading .animate-on-scroll { opacity: 1; transform: none; animation: none; }
+        .site-header:not(.is-floating):not(.show-cta) {
+            transform: none;
+            background-color: var(--white);
+            border-bottom-color: var(--border-subtle);
+        }
+    </style></noscript>
+</head>
+
+<body class="page-transition">
+    <div class="site-wrapper">
+
+        <header class="site-header is-scrolled show-cta">
+            <div class="container header-content">
+                <a href="../" class="logo transition-link">
+                    <img src="../assets/logo-noir.svg" alt="Solutions Terravia" class="logo-icon">
+                </a>
+
+                <nav class="main-nav">
+                    <a href="../services/" class="transition-link">Services<span class="material-symbols-outlined nav-chevron" aria-hidden="true">chevron_right</span></a>
+                    <a href="../login/" class="transition-link client-link">
+                        Espace client
+                        <span class="material-symbols-outlined client-icon">arrow_outward</span>
+                    </a>
+                    <a href="../apropos/" class="transition-link">À propos<span class="material-symbols-outlined nav-chevron" aria-hidden="true">chevron_right</span></a>
+                </nav>
+
+                <div class="header-actions">
+
+                    <a href="#contact-form-card" class="btn btn-primary" id="header-quote-btn" aria-hidden="true" tabindex="-1">Contactez-nous</a>
+                    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+                        <div class="burger-icon">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <button class="nav-scrim" type="button" tabindex="-1" aria-hidden="true"></button>
+
+        <main class="contact-main">
+            <div class="container">
+
+                <section class="contact-intro">
+                    <h1 class="animate-on-scroll">Discutons de votre projet</h1>
+                    <p class="lead animate-on-scroll">Téléphone, courriel ou formulaire — choisissez le canal qui vous convient. <span class="contact-intro-reassurance"><span class="material-symbols-outlined">schedule</span> Réponse sous 24 heures ouvrables.</span></p>
+                </section>
+
+                <div class="contact-layout">
+
+                    <aside class="contact-channels">
+                        <div class="channel-card animate-on-scroll">
+                            <span class="channel-icon material-symbols-outlined">call</span>
+                            <div class="channel-body">
+                                <span class="channel-label">Téléphone</span>
+                                <span class="channel-value">+1 (438) 229-0164</span>
+                            </div>
+                            <div class="channel-actions">
+                                <button type="button"
+                                        class="channel-copy"
+                                        data-copy="+1 (438) 229-0164"
+                                        aria-label="Copier le numéro de téléphone">
+                                    <span class="channel-copy-icon channel-copy-icon--default material-symbols-outlined">content_copy</span>
+                                    <span class="channel-copy-icon channel-copy-icon--done material-symbols-outlined">check</span>
+                                </button>
+                                <a href="tel:+14382290164"
+                                   class="channel-external material-symbols-outlined"
+                                   aria-label="Appeler le +1 (438) 229-0164">arrow_outward</a>
+                            </div>
+                        </div>
+
+                        <div class="channel-card animate-on-scroll">
+                            <span class="channel-icon material-symbols-outlined">mail</span>
+                            <div class="channel-body">
+                                <span class="channel-label">Courriel</span>
+                                <span class="channel-value">info@solutionsterravia.com</span>
+                            </div>
+                            <div class="channel-actions">
+                                <button type="button"
+                                        class="channel-copy"
+                                        data-copy="info@solutionsterravia.com"
+                                        aria-label="Copier l'adresse courriel">
+                                    <span class="channel-copy-icon channel-copy-icon--default material-symbols-outlined">content_copy</span>
+                                    <span class="channel-copy-icon channel-copy-icon--done material-symbols-outlined">check</span>
+                                </button>
+                                <a href="mailto:info@solutionsterravia.com"
+                                   class="channel-external material-symbols-outlined"
+                                   aria-label="Envoyer un courriel à info@solutionsterravia.com">arrow_outward</a>
+                            </div>
+                        </div>
+
+                        <div class="channel-card animate-on-scroll">
+                            <span class="channel-icon material-symbols-outlined">location_on</span>
+                            <div class="channel-body">
+                                <span class="channel-label">Bureau</span>
+
+                                <address>1453 rue Beaubien Est<br>Montréal, QC H2G 3C6</address>
+                            </div>
+                            <div class="channel-actions">
+                                <button type="button"
+                                        class="channel-copy"
+                                        data-copy="1453 rue Beaubien Est, Montréal, QC H2G 3C6"
+                                        aria-label="Copier l'adresse">
+                                    <span class="channel-copy-icon channel-copy-icon--default material-symbols-outlined">content_copy</span>
+                                    <span class="channel-copy-icon channel-copy-icon--done material-symbols-outlined">check</span>
+                                </button>
+
+                                <a href="https://www.google.com/maps/search/?api=1&amp;query=1453+rue+Beaubien+Est+Montr%C3%A9al+QC+H2G+3C6"
+                                   target="_blank" rel="noopener noreferrer"
+                                   class="channel-external material-symbols-outlined"
+                                   aria-label="Ouvrir l'adresse dans Google Maps">arrow_outward</a>
+                            </div>
+                        </div>
+
+                        <span class="channel-copy-live" aria-live="polite" aria-atomic="true"></span>
+                    </aside>
+
+                    <div class="contact-divider" aria-hidden="true">
+                        <span class="contact-divider-label">OU</span>
+                    </div>
+
+                    <section class="contact-form-section">
+                        <div class="form-card" id="contact-form-card">
+                            <header class="form-card-header">
+                                <h2>Décrivez votre besoin</h2>
+                                <p class="lead">Quelques informations suffisent — on revient vers vous rapidement.</p>
+                            </header>
+
+                            <form id="contact-form" class="form-stack" novalidate>
+
+                                <div id="contact-error" class="error-banner" role="alert" aria-live="polite"></div>
+                                <div id="contact-success" class="success-banner" role="status" aria-live="polite"></div>
+
+                                <div class="input-row">
+                                    <div class="input-group">
+                                        <label class="input-label" for="contact-name">Nom</label>
+                                        <div class="input-wrapper">
+                                            <span class="material-symbols-outlined input-icon">person</span>
+                                            <input class="form-input" id="contact-name" name="name" type="text" required placeholder="Votre nom" autocomplete="name" />
+                                        </div>
+                                    </div>
+
+                                    <div class="input-group">
+                                        <label class="input-label" for="contact-email">Courriel</label>
+                                        <div class="input-wrapper">
+                                            <span class="material-symbols-outlined input-icon">mail</span>
+                                            <input class="form-input" id="contact-email" name="email" type="email" required placeholder="vous@exemple.com" autocomplete="email" />
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="input-group">
+                                    <label class="input-label" for="contact-org">Organisation <span class="input-optional">(facultatif)</span></label>
+                                    <div class="input-wrapper">
+                                        <span class="material-symbols-outlined input-icon">business</span>
+                                        <input class="form-input" id="contact-org" name="organization" type="text" placeholder="Nom de l'entreprise" autocomplete="organization" />
+                                    </div>
+                                </div>
+
+                                <div class="input-group">
+                                    <label class="input-label" id="services-label">Services recherchés <span class="input-optional">(facultatif)</span></label>
+                                    <div class="services-dropdown" id="services-dropdown">
+                                        <div class="input-wrapper">
+                                            <span class="material-symbols-outlined input-icon">format_list_bulleted</span>
+                                            <button type="button"
+                                                    class="form-input services-trigger"
+                                                    id="services-trigger"
+                                                    aria-haspopup="listbox"
+                                                    aria-expanded="false"
+                                                    aria-labelledby="services-label">
+                                                <span class="services-trigger-text">Sélectionner des services…</span>
+                                                <span class="material-symbols-outlined services-chevron">expand_more</span>
+                                            </button>
+                                        </div>
+                                        <div class="services-panel" role="listbox" aria-multiselectable="true" aria-labelledby="services-label">
+                                            <label class="service-option">
+                                                <input class="checkbox-input" type="checkbox" name="services" value="arpentage" />
+                                                <span class="service-box"><span class="material-symbols-outlined service-check">check</span></span>
+                                                <span class="service-option-label">Arpentage</span>
+                                            </label>
+                                            <label class="service-option">
+                                                <input class="checkbox-input" type="checkbox" name="services" value="minier" />
+                                                <span class="service-box"><span class="material-symbols-outlined service-check">check</span></span>
+                                                <span class="service-option-label">Secteur Minier</span>
+                                            </label>
+                                            <label class="service-option">
+                                                <input class="checkbox-input" type="checkbox" name="services" value="civil" />
+                                                <span class="service-box"><span class="material-symbols-outlined service-check">check</span></span>
+                                                <span class="service-option-label">Génie Civil et Construction</span>
+                                            </label>
+                                            <label class="service-option">
+                                                <input class="checkbox-input" type="checkbox" name="services" value="architecture" />
+                                                <span class="service-box"><span class="material-symbols-outlined service-check">check</span></span>
+                                                <span class="service-option-label">Architecture et Bâtiment</span>
+                                            </label>
+                                            <label class="service-option">
+                                                <input class="checkbox-input" type="checkbox" name="services" value="environnement" />
+                                                <span class="service-box"><span class="material-symbols-outlined service-check">check</span></span>
+                                                <span class="service-option-label">Environnement</span>
+                                            </label>
+                                            <label class="service-option">
+                                                <input class="checkbox-input" type="checkbox" name="services" value="territoire" />
+                                                <span class="service-box"><span class="material-symbols-outlined service-check">check</span></span>
+                                                <span class="service-option-label">Municipalités</span>
+                                            </label>
+                                            <label class="service-option">
+                                                <input class="checkbox-input" type="checkbox" name="services" value="autre" />
+                                                <span class="service-box"><span class="material-symbols-outlined service-check">check</span></span>
+                                                <span class="service-option-label">Autre besoin</span>
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <div class="services-tags" id="services-tags" aria-live="polite"></div>
+                                </div>
+
+                                <div class="input-group">
+                                    <label class="input-label" for="contact-message">Décrivez votre projet</label>
+
+                                    <div class="input-wrapper">
+                                        <textarea id="contact-message" name="message" class="form-input form-textarea" rows="4" required placeholder="Surface approximative, échéance, livrables attendus…"></textarea>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary form-submit">
+                                    Envoyer ma demande
+                                    <span class="material-symbols-outlined">send</span>
+                                </button>
+
+                            </form>
+                        </div>
+                    </section>
+
+                </div>
+            </div>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="../" class="logo transition-link">
+                            <img src="../assets/logo-noir.svg" alt="Solutions Terravia" class="logo-icon">
+                        </a>
+                        <p>Levés, traitement et livrables<br>géospatiaux.</p>
+                    </div>
+
+                    <div class="footer-links">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="../services/#arpentage" class="transition-link">Arpentage</a></li>
+                            <li><a href="../services/#minier" class="transition-link">Secteur Minier</a></li>
+                            <li><a href="../services/#civil" class="transition-link">Génie Civil et Construction</a></li>
+                            <li><a href="../services/#architecture" class="transition-link">Architecture et Bâtiment</a></li>
+                            <li><a href="../services/#environnement" class="transition-link">Environnement</a></li>
+                            <li><a href="../services/#territoire" class="transition-link">Municipalités</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-links">
+                        <h4>Entreprise</h4>
+                        <ul>
+                            <li><a href="../apropos/" class="transition-link">À propos</a></li>
+                            <li><a href="#" class="link-placeholder">Carrières</a></li>
+                            <li><a href="#" class="link-placeholder">Blogue technique</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-contact">
+                        <h4>Contactez-nous</h4>
+                        <ul>
+                            <li><span class="material-symbols-outlined icon">call</span> +1 (438) 229-0164</li>
+                            <li><span class="material-symbols-outlined icon">mail</span> info@solutionsterravia.com</li>
+                            <li>
+                                <span class="material-symbols-outlined icon">location_on</span>
+                                <address>
+                                    1453, rue Beaubien Est<br>
+                                    Montréal, QC H2G 3C6
+                                </address>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>© 2026 Terravia. Tous droits réservés.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>
